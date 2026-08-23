@@ -16,5 +16,9 @@
     "biographical film",
     "historical film"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "FR",
+    "UA"
+  ]
 }

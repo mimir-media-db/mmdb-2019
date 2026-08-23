@@ -17,5 +17,14 @@
     "Drama",
     "Thriller"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "AR",
+    "CO",
+    "DE",
+    "DK",
+    "SE",
+    "US",
+    "UY"
+  ]
 }

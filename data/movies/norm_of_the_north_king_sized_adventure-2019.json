@@ -17,5 +17,11 @@
     "Animation",
     "Comedy"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "CN",
+    "IN",
+    "KR",
+    "US"
+  ]
 }

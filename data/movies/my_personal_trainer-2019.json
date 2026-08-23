@@ -14,5 +14,8 @@
     "LGBTQ-related film",
     "romantic comedy film"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
 }

@@ -12,5 +12,8 @@
   "genres": [
     "web drama"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
 }

@@ -14,5 +14,8 @@
     "anthology series",
     "police procedural"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "DE"
+  ]
 }

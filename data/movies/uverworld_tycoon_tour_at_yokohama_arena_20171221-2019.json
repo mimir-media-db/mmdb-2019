@@ -15,5 +15,8 @@
     "concert film",
     "rock fusion"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "JP"
+  ]
 }

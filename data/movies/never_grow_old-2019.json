@@ -16,5 +16,13 @@
     "Thriller",
     "Western"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "BE",
+    "FR",
+    "GB",
+    "IE",
+    "LU",
+    "US"
+  ]
 }

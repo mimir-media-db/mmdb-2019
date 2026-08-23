@@ -7,7 +7,10 @@
   "external_ids": {
     "wikidata": "Q79591008"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2019-11-29",
-  "runtime_minutes": 143
+  "runtime_minutes": 143,
+  "countries": [
+    "BD"
+  ]
 }

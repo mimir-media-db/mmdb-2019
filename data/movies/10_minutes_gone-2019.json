@@ -16,5 +16,10 @@
     "Crime",
     "Mystery"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "CA",
+    "IE",
+    "US"
+  ]
 }

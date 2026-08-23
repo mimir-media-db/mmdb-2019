@@ -16,5 +16,9 @@
     "Game-Show",
     "Reality-TV"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "MX",
+    "US"
+  ]
 }
