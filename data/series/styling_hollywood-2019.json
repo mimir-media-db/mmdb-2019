@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_styling_hollywood_2019",
+  "title": "Styling Hollywood",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q67144443",
+    "imdb": "tt10715202",
+    "tmdb": 93059
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

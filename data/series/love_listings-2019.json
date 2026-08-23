@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_love_listings_2019",
+  "title": "Love & Listings",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q106511611",
+    "imdb": "tt10583844"
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

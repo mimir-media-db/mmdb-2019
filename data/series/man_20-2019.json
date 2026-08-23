@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_man_20_2019",
+  "title": "Man 2.0",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q112147341",
+    "tmdb": 203175
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 6,
+  "genres": [
+    "documentary television program"
+  ],
+  "is_adult": false,
+  "countries": [
+    "FR"
+  ]
+}

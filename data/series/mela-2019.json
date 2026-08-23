@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_mela_2019",
+  "title": "Mela",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q56247944",
+    "imdb": "tt9856158"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 10,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "UG"
+  ]
+}

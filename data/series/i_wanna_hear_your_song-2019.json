@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_i_wanna_hear_your_song_2019",
+  "title": "I Wanna Hear Your Song",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q63474646",
+    "imdb": "tt10449370",
+    "tmdb": 90237
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 32,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Music"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_grand_hotel_2019",
+  "title": "Grand Hotel",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q53618437",
+    "imdb": "tt7671068",
+    "tmdb": 82092
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 13,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

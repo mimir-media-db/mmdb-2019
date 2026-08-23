@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_family_reunion_2019",
+  "title": "Family Reunion",
+  "start_year": 2019,
+  "end_year": 2022,
+  "external_ids": {
+    "wikidata": "Q64825475",
+    "imdb": "tt9153270",
+    "tmdb": 87093
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 35,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

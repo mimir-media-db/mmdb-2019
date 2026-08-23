@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_big_issue_2019",
+  "title": "Big Issue",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q60310462",
+    "imdb": "tt9772798",
+    "tmdb": 87188
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 32,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

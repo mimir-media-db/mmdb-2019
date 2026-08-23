@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_legend_of_haolan_2019",
+  "title": "The Legend of Haolan",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q56272664",
+    "imdb": "tt9632208",
+    "tmdb": 86053
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 62,
+  "genres": [
+    "Drama",
+    "History",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CN"
+  ]
+}

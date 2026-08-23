@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "s_aurel_2019",
+  "title": "Aurel",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q109733869"
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "sitcom"
+  ],
+  "is_adult": false,
+  "countries": []
+}

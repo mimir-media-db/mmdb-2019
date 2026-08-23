@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_natsuzora_2019",
+  "title": "Natsuzora",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q48937958",
+    "imdb": "tt10354614",
+    "tmdb": 92993
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 156,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "JP"
+  ]
+}

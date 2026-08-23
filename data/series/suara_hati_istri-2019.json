@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_suara_hati_istri_2019",
+  "title": "Suara Hati Istri",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q97223915"
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Drama",
+    "Spy",
+    "religious film"
+  ],
+  "is_adult": false,
+  "countries": [
+    "ID"
+  ]
+}

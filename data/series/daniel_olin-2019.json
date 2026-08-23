@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_daniel_olin_2019",
+  "title": "Daniel Olin",
+  "start_year": 2019,
+  "end_year": 2022,
+  "external_ids": {
+    "wikidata": "Q112896548"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "total_episodes": 68,
+  "genres": [
+    "talk show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "FI"
+  ]
+}

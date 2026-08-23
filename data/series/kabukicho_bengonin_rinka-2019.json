@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_kabukicho_bengonin_rinka_2019",
+  "title": "Kabukichō Bengonin Rinka",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q106165406"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 12,
+  "genres": [
+    "drama television series"
+  ],
+  "is_adult": false,
+  "countries": [
+    "JP"
+  ]
+}

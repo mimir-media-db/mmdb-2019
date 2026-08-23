@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_perfume_2019",
+  "title": "Perfume",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q63064483",
+    "imdb": "tt10307796",
+    "tmdb": 89927
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 32,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

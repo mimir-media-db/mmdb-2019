@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_krass_abschlussklasse_2019",
+  "title": "Krass Abschlussklasse",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q85338269"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 15,
+  "genres": [
+    "soap opera"
+  ],
+  "is_adult": false,
+  "countries": [
+    "DE"
+  ]
+}

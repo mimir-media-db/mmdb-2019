@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_kurulus_osman_2019",
+  "title": "Kuruluş: Osman",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q64878719",
+    "imdb": "tt11093718",
+    "tmdb": 95603
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 6,
+  "total_episodes": 177,
+  "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "TR"
+  ]
+}

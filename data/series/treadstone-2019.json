@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_treadstone_2019",
+  "title": "Treadstone",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q60741406",
+    "imdb": "tt8289480",
+    "tmdb": 83949
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 10,
+  "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

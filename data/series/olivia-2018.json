@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_olivia_2018",
+  "title": "Olivia",
+  "start_year": 2018,
+  "end_year": 2018,
+  "external_ids": {
+    "wikidata": "Q68646129",
+    "imdb": "tt9758080",
+    "tmdb": 93690
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 6,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+  ],
+  "is_adult": false,
+  "countries": [
+    "FR"
+  ]
+}

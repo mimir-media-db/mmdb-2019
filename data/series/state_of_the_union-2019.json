@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "s_state_of_the_union_2019",
+  "title": "State of the Union",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q55633927",
+    "imdb": "tt8708280",
+    "tmdb": 87984
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 20,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB",
+    "US"
+  ]
+}

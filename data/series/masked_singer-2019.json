@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_masked_singer_2019",
+  "title": "The Masked Singer",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q65053665",
+    "imdb": "tt10970268",
+    "tmdb": 94168
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 10,
+  "genres": [
+    "Family",
+    "Music",
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AU"
+  ]
+}

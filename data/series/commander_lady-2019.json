@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_commander_lady_2019",
+  "title": "Commander Lady",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q67081036",
+    "imdb": "tt13932272"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 12,
+  "genres": [
+    "History"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IR"
+  ]
+}

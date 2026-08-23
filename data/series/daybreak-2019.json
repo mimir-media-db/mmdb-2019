@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_daybreak_2019",
+  "title": "Daybreak",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q63738808",
+    "imdb": "tt8755226",
+    "tmdb": 83478
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 10,
+  "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

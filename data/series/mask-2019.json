@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_mask_2019",
+  "title": "Mask",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q65051889",
+    "tmdb": 93198
+  },
+  "last_updated": "2026-08-23",
+  "countries": [
+    "CN"
+  ]
+}

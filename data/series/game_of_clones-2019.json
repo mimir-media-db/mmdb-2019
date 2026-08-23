@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_game_of_clones_2019",
+  "title": "Game of Clones",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q97170540",
+    "imdb": "tt9808680",
+    "tmdb": 77420
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Reality-TV",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

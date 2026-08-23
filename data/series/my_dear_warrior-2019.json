@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_my_dear_warrior_2019",
+  "title": "My Dear Warrior",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q78209980",
+    "imdb": "tt11281912",
+    "tmdb": 93581
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Fantasy",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "TH"
+  ]
+}

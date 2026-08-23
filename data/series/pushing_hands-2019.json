@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_pushing_hands_2019",
+  "title": "Pushing Hands",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q65050536",
+    "imdb": "tt11720102",
+    "tmdb": 87713
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 47,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CN"
+  ]
+}

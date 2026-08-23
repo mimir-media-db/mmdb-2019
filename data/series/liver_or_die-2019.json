@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_liver_or_die_2019",
+  "title": "Liver or Die",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q59954954",
+    "imdb": "tt9466856",
+    "tmdb": 85444
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 40,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

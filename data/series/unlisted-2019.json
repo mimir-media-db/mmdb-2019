@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_unlisted_2019",
+  "title": "The Unlisted",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q73029087",
+    "imdb": "tt9184592",
+    "tmdb": 94625
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 15,
+  "genres": [
+    "Crime",
+    "Family",
+    "Sci-Fi"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AU"
+  ]
+}

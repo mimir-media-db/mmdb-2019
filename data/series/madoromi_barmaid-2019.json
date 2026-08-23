@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_madoromi_barmaid_2019",
+  "title": "Madoromi Barmaid",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q110182596"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 12,
+  "genres": [
+    "drama television series"
+  ],
+  "is_adult": false,
+  "countries": [
+    "JP"
+  ]
+}

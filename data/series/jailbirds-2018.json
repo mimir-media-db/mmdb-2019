@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_jailbirds_2018",
+  "title": "Jailbirds",
+  "start_year": 2018,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q63685361",
+    "imdb": "tt10243628",
+    "tmdb": 89295
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

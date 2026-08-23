@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_running_man_vietnam_2019",
+  "title": "Running Man Vietnam",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q65062397"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "total_episodes": 32,
+  "genres": [
+    "reality television"
+  ],
+  "is_adult": false,
+  "countries": [
+    "VN"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_back_street_girls_gokudols_2019",
+  "title": "Back Street Girls: Gokudols",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q130255027",
+    "imdb": "tt12757160",
+    "tmdb": 88791
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 6,
+  "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+  ],
+  "is_adult": false,
+  "countries": [
+    "JP"
+  ]
+}

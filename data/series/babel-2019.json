@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_babel_2019",
+  "title": "Babel",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q61017351",
+    "imdb": "tt9467014",
+    "tmdb": 85541
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 16,
+  "genres": [
+    "Drama",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_korean_hostel_in_spain_2019",
+  "title": "Korean Hostel in Spain",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q60996925",
+    "tmdb": 87444
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 11,
+  "genres": [
+    "reality television",
+    "travel documentary"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

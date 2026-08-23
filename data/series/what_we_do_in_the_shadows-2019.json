@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_what_we_do_in_the_shadows_2019",
+  "title": "What We Do in the Shadows",
+  "start_year": 2019,
+  "end_year": 2024,
+  "external_ids": {
+    "wikidata": "Q55637582",
+    "imdb": "tt7908628",
+    "tmdb": 83631
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 6,
+  "total_episodes": 61,
+  "genres": [
+    "Comedy",
+    "Fantasy",
+    "Horror"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

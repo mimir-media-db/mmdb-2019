@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "s_rannamaja_2018",
+  "title": "Rannamaja",
+  "start_year": 2018,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q125862559"
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "reality show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "EE"
+  ]
+}

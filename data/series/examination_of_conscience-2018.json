@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_examination_of_conscience_2018",
+  "title": "Examination of Conscience",
+  "start_year": 2018,
+  "end_year": 2018,
+  "external_ids": {
+    "wikidata": "Q61466537",
+    "imdb": "tt9584024",
+    "tmdb": 86169
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 3,
+  "genres": [
+    "Crime",
+    "Documentary",
+    "History"
+  ],
+  "is_adult": false,
+  "countries": [
+    "ES"
+  ]
+}

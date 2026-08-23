@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_vakuum_2018",
+  "title": "Vakuum",
+  "start_year": 2018,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q64853854",
+    "imdb": "tt11836184",
+    "tmdb": 124028
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "FI"
+  ]
+}

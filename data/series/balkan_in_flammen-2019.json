@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_balkan_in_flammen_2019",
+  "title": "Balkan in Flammen",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q106117249",
+    "tmdb": 203029
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 3,
+  "genres": [
+    "documentary"
+  ],
+  "is_adult": false,
+  "countries": [
+    "DE"
+  ]
+}

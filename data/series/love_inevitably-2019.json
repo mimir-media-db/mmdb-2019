@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_love_inevitably_2019",
+  "title": "Love, Inevitably",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q89553620",
+    "imdb": "tt7905506",
+    "tmdb": 99232
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 7,
+  "genres": [
+    "Comedy",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "ES",
+    "IT"
+  ]
+}

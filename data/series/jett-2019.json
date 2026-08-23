@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_jett_2019",
+  "title": "Jett",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q55615043",
+    "imdb": "tt8594276",
+    "tmdb": 84303
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 9,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

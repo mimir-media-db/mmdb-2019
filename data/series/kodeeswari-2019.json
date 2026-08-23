@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "s_kodeeswari_2019",
+  "title": "Kodeeswari",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q85952061"
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "game show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IN"
+  ]
+}

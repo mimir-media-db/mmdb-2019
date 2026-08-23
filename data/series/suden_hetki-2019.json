@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_suden_hetki_2019",
+  "title": "Suden hetki",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q64168663",
+    "imdb": "tt9637176",
+    "tmdb": 129596
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "FI"
+  ]
+}

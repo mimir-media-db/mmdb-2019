@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_mystery_ball_2019",
+  "title": "The Mystery Ball",
+  "start_year": 2019,
+  "end_year": 2020,
+  "external_ids": {
+    "wikidata": "Q105846191"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 52,
+  "genres": [
+    "game show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "VN"
+  ]
+}

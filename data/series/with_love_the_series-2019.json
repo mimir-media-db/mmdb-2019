@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_with_love_the_series_2019",
+  "title": "With Love: The Series",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q84049098"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 15,
+  "genres": [
+    "Spy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "TH"
+  ]
+}

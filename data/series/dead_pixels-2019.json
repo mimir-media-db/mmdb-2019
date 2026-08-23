@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_dead_pixels_2019",
+  "title": "Dead Pixels",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q65087583",
+    "imdb": "tt7559438",
+    "tmdb": 88028
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 12,
+  "genres": [
+    "Comedy",
+    "Fantasy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

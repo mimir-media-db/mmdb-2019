@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_za_oponou_2019",
+  "title": "Za oponou",
+  "start_year": 2019,
+  "end_year": 2018,
+  "external_ids": {
+    "wikidata": "Q61727942",
+    "imdb": "tt11097710",
+    "tmdb": 87931
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CZ"
+  ]
+}

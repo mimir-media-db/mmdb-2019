@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_stulecie_winnych_2019",
+  "title": "Stulecie Winnych",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q65160038",
+    "imdb": "tt9040760",
+    "tmdb": 86952
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "total_episodes": 39,
+  "genres": [
+    "Drama",
+    "History",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "PL"
+  ]
+}

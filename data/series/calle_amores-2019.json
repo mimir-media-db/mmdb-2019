@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_calle_amores_2019",
+  "title": "Calle amores",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q65163256"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 191,
+  "countries": [
+    "EC"
+  ]
+}

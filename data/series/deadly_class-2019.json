@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_deadly_class_2019",
+  "title": "Deadly Class",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q52096005",
+    "imdb": "tt5924572",
+    "tmdb": 75663
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 10,
+  "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

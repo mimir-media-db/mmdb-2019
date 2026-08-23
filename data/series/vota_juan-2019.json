@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_vota_juan_2019",
+  "title": "Vota Juan",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q61010036",
+    "imdb": "tt8387272",
+    "tmdb": 86127
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "ES"
+  ]
+}

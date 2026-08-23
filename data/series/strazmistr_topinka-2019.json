@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "s_strazmistr_topinka_2019",
+  "title": "Strázmistr Topinka",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q55456447",
+    "imdb": "tt9535234",
+    "tmdb": 85816
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 13,
+  "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CZ",
+    "SK"
+  ]
+}

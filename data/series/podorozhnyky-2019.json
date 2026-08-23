@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_podorozhnyky_2019",
+  "title": "Podorozhnyky",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q60987089",
+    "imdb": "tt10749964"
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "UA"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_virgin_river_2019",
+  "title": "Virgin River",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q60745869",
+    "imdb": "tt9077530",
+    "tmdb": 88324
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 7,
+  "total_episodes": 64,
+  "genres": [
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}
