@@ -17,5 +17,17 @@
     "Fantasy",
     "Horror"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "AR",
+    "CA",
+    "CO",
+    "CR",
+    "ES",
+    "GB",
+    "MX",
+    "PY",
+    "TW",
+    "US"
+  ]
 }

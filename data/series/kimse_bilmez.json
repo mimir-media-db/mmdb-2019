@@ -7,6 +7,9 @@
   "external_ids": {
     "wikidata": "Q71155182"
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 27
+  "last_updated": "2026-08-23",
+  "total_episodes": 27,
+  "countries": [
+    "TR"
+  ]
 }

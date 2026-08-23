@@ -16,5 +16,10 @@
     "Adventure",
     "Fantasy"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "BE",
+    "FR",
+    "UA"
+  ]
 }

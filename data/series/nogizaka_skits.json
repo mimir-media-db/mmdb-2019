@@ -13,5 +13,8 @@
     "variety show",
     "sketch comedy"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "JP"
+  ]
 }

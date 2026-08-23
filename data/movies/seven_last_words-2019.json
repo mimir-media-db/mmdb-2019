@@ -17,5 +17,12 @@
     "Music",
     "Musical"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "CA",
+    "CO",
+    "HT",
+    "IR",
+    "US"
+  ]
 }

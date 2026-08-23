@@ -15,5 +15,16 @@
   "genres": [
     "Drama"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "AM",
+    "AT",
+    "BG",
+    "CZ",
+    "DE",
+    "FR",
+    "IT",
+    "LT",
+    "US"
+  ]
 }
