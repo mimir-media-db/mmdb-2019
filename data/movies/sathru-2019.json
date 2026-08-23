@@ -7,6 +7,10 @@
   "external_ids": {
     "wikidata": "Q65075854"
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2019-03-08"
+  "last_updated": "2026-08-23",
+  "release_date": "2019-03-08",
+  "genres": [
+    "Romantic Comedy"
+  ],
+  "is_adult": false
 }

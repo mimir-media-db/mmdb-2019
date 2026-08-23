@@ -7,7 +7,12 @@
   "external_ids": {
     "wikidata": "Q60291192"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 5,
-  "total_episodes": 76
+  "total_episodes": 76,
+  "genres": [
+    "anthology series",
+    "telenovela"
+  ],
+  "is_adult": false
 }

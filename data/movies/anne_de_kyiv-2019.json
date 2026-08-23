@@ -8,7 +8,13 @@
     "wikidata": "Q37410735",
     "tmdb": 494657
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2019-01-01",
-  "runtime_minutes": 120
+  "runtime_minutes": 120,
+  "genres": [
+    "Drama",
+    "biographical film",
+    "historical film"
+  ],
+  "is_adult": false
 }

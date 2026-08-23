@@ -9,5 +9,10 @@
     "imdb": "tt11281912",
     "tmdb": 93581
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Fantasy",
+    "Romance"
+  ],
+  "is_adult": false
 }

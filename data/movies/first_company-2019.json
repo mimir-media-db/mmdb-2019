@@ -9,7 +9,12 @@
     "imdb": "tt9869952",
     "tmdb": 926534
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2019-03-21",
-  "runtime_minutes": 100
+  "runtime_minutes": 100,
+  "genres": [
+    "Documentary",
+    "War"
+  ],
+  "is_adult": false
 }

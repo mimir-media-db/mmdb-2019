@@ -9,6 +9,10 @@
     "imdb": "tt4060544",
     "tmdb": 593680
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2019-01-01"
+  "last_updated": "2026-08-23",
+  "release_date": "2019-01-01",
+  "genres": [
+    "Music"
+  ],
+  "is_adult": false
 }

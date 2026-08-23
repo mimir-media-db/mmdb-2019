@@ -9,5 +9,9 @@
     "imdb": "tt12048116",
     "tmdb": 135437
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "History"
+  ],
+  "is_adult": false
 }

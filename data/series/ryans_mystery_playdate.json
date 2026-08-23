@@ -9,7 +9,13 @@
     "imdb": "tt9845168",
     "tmdb": 88005
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 4,
-  "total_episodes": 117
+  "total_episodes": 117,
+  "genres": [
+    "Animation",
+    "Family",
+    "Mystery"
+  ],
+  "is_adult": false
 }

@@ -9,6 +9,12 @@
     "imdb": "tt10133300",
     "tmdb": 606224
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2019-08-02"
+  "last_updated": "2026-08-23",
+  "release_date": "2019-08-02",
+  "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+  ],
+  "is_adult": false
 }

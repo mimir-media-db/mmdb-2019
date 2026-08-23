@@ -8,7 +8,11 @@
     "wikidata": "Q109139753",
     "imdb": "tt15112734"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 4,
-  "total_episodes": 17
+  "total_episodes": 17,
+  "genres": [
+    "Documentary"
+  ],
+  "is_adult": false
 }

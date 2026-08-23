@@ -8,6 +8,11 @@
     "wikidata": "Q65059868",
     "tmdb": 119003
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 30
+  "last_updated": "2026-08-23",
+  "total_episodes": 30,
+  "genres": [
+    "Drama",
+    "Spy"
+  ],
+  "is_adult": false
 }

@@ -8,7 +8,11 @@
     "wikidata": "Q86732167",
     "tmdb": 109546
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 2,
-  "total_episodes": 2
+  "total_episodes": 2,
+  "genres": [
+    "documentary"
+  ],
+  "is_adult": false
 }

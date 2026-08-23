@@ -8,6 +8,12 @@
     "wikidata": "Q67617600",
     "imdb": "tt9042606"
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2019-01-25"
+  "last_updated": "2026-08-23",
+  "release_date": "2019-01-25",
+  "genres": [
+    "Drama",
+    "Short",
+    "War"
+  ],
+  "is_adult": false
 }

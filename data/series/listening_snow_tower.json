@@ -9,6 +9,12 @@
     "imdb": "tt10949694",
     "tmdb": 89423
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 56
+  "last_updated": "2026-08-23",
+  "total_episodes": 56,
+  "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy"
+  ],
+  "is_adult": false
 }

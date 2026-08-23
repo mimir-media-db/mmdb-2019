@@ -9,7 +9,11 @@
     "imdb": "tt11252634",
     "tmdb": 851814
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2019-07-21",
-  "runtime_minutes": 44
+  "runtime_minutes": 44,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false
 }

@@ -8,6 +8,11 @@
     "wikidata": "Q70758293",
     "tmdb": 243214
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 12
+  "last_updated": "2026-08-23",
+  "total_episodes": 12,
+  "genres": [
+    "anthology series",
+    "police procedural"
+  ],
+  "is_adult": false
 }

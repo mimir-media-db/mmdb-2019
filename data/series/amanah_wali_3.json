@@ -7,6 +7,13 @@
   "external_ids": {
     "wikidata": "Q109058079"
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 40
+  "last_updated": "2026-08-23",
+  "total_episodes": 40,
+  "genres": [
+    "soap opera",
+    "Drama",
+    "Western",
+    "religious film"
+  ],
+  "is_adult": false
 }

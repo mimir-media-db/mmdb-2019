@@ -8,6 +8,10 @@
     "wikidata": "Q67081036",
     "imdb": "tt13932272"
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 12
+  "last_updated": "2026-08-23",
+  "total_episodes": 12,
+  "genres": [
+    "History"
+  ],
+  "is_adult": false
 }

@@ -8,6 +8,10 @@
     "wikidata": "Q72984595",
     "imdb": "tt11203290"
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2019-10-27"
+  "last_updated": "2026-08-23",
+  "release_date": "2019-10-27",
+  "genres": [
+    "Short"
+  ],
+  "is_adult": false
 }

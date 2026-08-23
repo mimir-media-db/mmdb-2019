@@ -9,7 +9,13 @@
     "imdb": "tt2584384",
     "tmdb": 515001
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2019-09-08",
-  "runtime_minutes": 108
+  "runtime_minutes": 108,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "War"
+  ],
+  "is_adult": false
 }

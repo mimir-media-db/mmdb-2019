@@ -9,7 +9,12 @@
     "imdb": "tt8406276",
     "tmdb": 579681
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2019-01-01",
-  "runtime_minutes": 135
+  "runtime_minutes": 135,
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "is_adult": false
 }

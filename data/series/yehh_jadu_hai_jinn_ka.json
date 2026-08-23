@@ -8,5 +8,11 @@
     "wikidata": "Q73923815",
     "imdb": "tt11180176"
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+  ],
+  "is_adult": false
 }

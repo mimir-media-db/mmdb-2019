@@ -7,5 +7,9 @@
   "external_ids": {
     "wikidata": "Q61904823"
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "telenovela"
+  ],
+  "is_adult": false
 }

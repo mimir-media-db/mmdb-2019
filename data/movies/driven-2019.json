@@ -9,6 +9,12 @@
     "imdb": "tt5592796",
     "tmdb": 520016
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2019-08-16"
+  "last_updated": "2026-08-23",
+  "release_date": "2019-08-16",
+  "genres": [
+    "Biography",
+    "Comedy",
+    "Crime"
+  ],
+  "is_adult": false
 }

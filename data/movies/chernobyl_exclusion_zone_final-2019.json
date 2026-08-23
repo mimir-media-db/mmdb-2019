@@ -9,6 +9,11 @@
     "imdb": "tt10100620",
     "tmdb": 793445
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2019-10-10"
+  "last_updated": "2026-08-23",
+  "release_date": "2019-10-10",
+  "genres": [
+    "Science Fiction",
+    "Romantic Comedy"
+  ],
+  "is_adult": false
 }

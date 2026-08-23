@@ -9,7 +9,13 @@
     "imdb": "tt2527338",
     "tmdb": 181812
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2019-12-18",
-  "runtime_minutes": 142
+  "runtime_minutes": 142,
+  "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy"
+  ],
+  "is_adult": false
 }

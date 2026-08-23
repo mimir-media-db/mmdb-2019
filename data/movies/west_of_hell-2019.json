@@ -9,7 +9,13 @@
     "imdb": "tt4287470",
     "tmdb": 533938
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2019-01-21",
-  "runtime_minutes": 80
+  "runtime_minutes": 80,
+  "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror"
+  ],
+  "is_adult": false
 }

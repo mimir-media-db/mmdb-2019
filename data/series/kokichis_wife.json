@@ -8,5 +8,9 @@
     "wikidata": "Q65263051",
     "tmdb": 109371
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Jidaigeki"
+  ],
+  "is_adult": false
 }

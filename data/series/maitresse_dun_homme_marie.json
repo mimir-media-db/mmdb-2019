@@ -9,6 +9,10 @@
     "imdb": "tt25994322",
     "tmdb": 312497
   },
-  "last_updated": "2026-08-17",
-  "total_seasons": 3
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false
 }

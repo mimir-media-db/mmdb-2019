@@ -9,6 +9,12 @@
     "imdb": "tt8385474",
     "tmdb": 522518
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2019-05-03"
+  "last_updated": "2026-08-23",
+  "release_date": "2019-05-03",
+  "genres": [
+    "Adventure",
+    "Comedy",
+    "Drama"
+  ],
+  "is_adult": false
 }

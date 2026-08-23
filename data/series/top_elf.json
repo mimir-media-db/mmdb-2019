@@ -9,5 +9,10 @@
     "imdb": "tt11018018",
     "tmdb": 95265
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Family",
+    "Game-Show"
+  ],
+  "is_adult": false
 }

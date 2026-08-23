@@ -8,7 +8,8 @@
     "wikidata": "Q128212704",
     "imdb": "tt16764328"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2019-12-12",
-  "runtime_minutes": 18
+  "runtime_minutes": 18,
+  "is_adult": false
 }

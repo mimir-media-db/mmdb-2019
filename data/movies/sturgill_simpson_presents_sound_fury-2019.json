@@ -9,7 +9,13 @@
     "imdb": "tt10682000",
     "tmdb": 624989
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2019-01-01",
-  "runtime_minutes": 41
+  "runtime_minutes": 41,
+  "genres": [
+    "Animation",
+    "Music",
+    "Sci-Fi"
+  ],
+  "is_adult": false
 }

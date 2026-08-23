@@ -9,6 +9,12 @@
     "imdb": "tt10530128",
     "tmdb": 610737
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2019-07-18"
+  "last_updated": "2026-08-23",
+  "release_date": "2019-07-18",
+  "genres": [
+    "Animation",
+    "Fantasy",
+    "Musical"
+  ],
+  "is_adult": false
 }

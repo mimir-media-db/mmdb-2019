@@ -8,6 +8,11 @@
     "wikidata": "Q106504977",
     "imdb": "tt12185054"
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2019-12-24"
+  "last_updated": "2026-08-23",
+  "release_date": "2019-12-24",
+  "genres": [
+    "Horror",
+    "Short"
+  ],
+  "is_adult": false
 }
