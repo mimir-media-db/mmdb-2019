@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_golmaal_jr_2019",
+  "title": "Golmaal Jr.",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q85763965",
+    "imdb": "tt10608760"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "total_episodes": 120,
+  "genres": [
+    "Animation",
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IN"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_masterchef_the_rematch_2019",
+  "title": "MasterChef: The Rematch",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q85784210"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 10,
+  "genres": [
+    "reality show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "BR"
+  ]
+}

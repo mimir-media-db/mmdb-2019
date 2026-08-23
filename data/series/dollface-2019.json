@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_dollface_2019",
+  "title": "Dollface",
+  "start_year": 2019,
+  "end_year": 2022,
+  "external_ids": {
+    "wikidata": "Q60751448",
+    "imdb": "tt7661046",
+    "tmdb": 84584
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 20,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

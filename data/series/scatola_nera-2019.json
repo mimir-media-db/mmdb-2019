@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "s_scatola_nera_2019",
+  "title": "Scatola nera",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q86666814"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 16,
+  "countries": [
+    "IT"
+  ]
+}

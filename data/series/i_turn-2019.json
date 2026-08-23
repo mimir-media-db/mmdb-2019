@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_i_turn_2019",
+  "title": "I Turn",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q65228813"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 12,
+  "countries": [
+    "JP"
+  ]
+}

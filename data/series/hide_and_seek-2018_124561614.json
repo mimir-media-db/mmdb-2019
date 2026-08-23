@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_hide_and_seek_2018_124561614",
+  "title": "Hide and Seek",
+  "start_year": 2018,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q124561614"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 8,
+  "genres": [
+    "Thriller"
+  ],
+  "is_adult": false,
+  "countries": [
+    "UA"
+  ]
+}

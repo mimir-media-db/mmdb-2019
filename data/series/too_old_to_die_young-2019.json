@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_too_old_to_die_young_2019",
+  "title": "Too Old to Die Young",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q30766143",
+    "imdb": "tt6517320",
+    "tmdb": 70168
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 10,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

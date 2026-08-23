@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_my_ambulance_2019",
+  "title": "My Ambulance",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q66686785",
+    "imdb": "tt11199114",
+    "tmdb": 93464
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 16,
+  "genres": [
+    "Comedy",
+    "Fantasy",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "TH"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_koroli_palat_2019",
+  "title": "Koroli palat",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q85993752",
+    "imdb": "tt11300732"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 20,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "UA"
+  ]
+}

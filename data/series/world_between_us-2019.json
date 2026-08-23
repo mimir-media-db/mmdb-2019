@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_world_between_us_2019",
+  "title": "The World Between Us",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q55708794",
+    "imdb": "tt10073114",
+    "tmdb": 87969
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 10,
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "TW"
+  ]
+}

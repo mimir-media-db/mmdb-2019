@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_possessed_2019",
+  "title": "Possessed",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q61099063",
+    "imdb": "tt9537306",
+    "tmdb": 86640
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 16,
+  "genres": [
+    "Comedy",
+    "Crime",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

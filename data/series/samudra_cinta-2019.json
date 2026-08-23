@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_samudra_cinta_2019",
+  "title": "Samudra Cinta",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q97238922",
+    "imdb": "tt18555832"
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "ID"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_il_silenzio_dellacqua_2019",
+  "title": "Il silenzio dell'acqua",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q62019539",
+    "imdb": "tt9741652",
+    "tmdb": 87901
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 8,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IT"
+  ]
+}

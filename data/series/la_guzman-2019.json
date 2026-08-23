@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "s_la_guzman_2019",
+  "title": "La Guzmán",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q55616407",
+    "imdb": "tt9776340",
+    "tmdb": 86201
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 59,
+  "genres": [
+    "Biography",
+    "Drama",
+    "Music"
+  ],
+  "is_adult": false,
+  "countries": [
+    "MX",
+    "US"
+  ]
+}

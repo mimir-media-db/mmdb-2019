@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_emergence_2019",
+  "title": "Emergence",
+  "start_year": 2019,
+  "end_year": 2020,
+  "external_ids": {
+    "wikidata": "Q64821530",
+    "imdb": "tt9169658",
+    "tmdb": 91962
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 13,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

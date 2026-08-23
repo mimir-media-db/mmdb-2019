@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "id": "s_witcher_2019",
+  "title": "The Witcher",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q47500433",
+    "imdb": "tt5180504",
+    "tmdb": 71912
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "total_episodes": 32,
+  "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "HU",
+    "PL",
+    "US"
+  ]
+}

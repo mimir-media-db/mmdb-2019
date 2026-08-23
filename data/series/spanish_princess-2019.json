@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_spanish_princess_2019",
+  "title": "The Spanish Princess",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q55012267",
+    "imdb": "tt8417308",
+    "tmdb": 86428
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 16,
+  "genres": [
+    "Drama",
+    "History",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB",
+    "US"
+  ]
+}

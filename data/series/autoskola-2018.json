@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_autoskola_2018",
+  "title": "Autoskola",
+  "start_year": 2018,
+  "end_year": 2018,
+  "external_ids": {
+    "wikidata": "Q61355920",
+    "imdb": "tt9531274",
+    "tmdb": 88353
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "SK"
+  ]
+}

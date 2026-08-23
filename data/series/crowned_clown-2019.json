@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_crowned_clown_2019",
+  "title": "The Crowned Clown",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q59398667",
+    "imdb": "tt9266592",
+    "tmdb": 85405
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 16,
+  "genres": [
+    "Drama",
+    "History",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

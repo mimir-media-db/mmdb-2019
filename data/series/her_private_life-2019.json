@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_her_private_life_2019",
+  "title": "Her Private Life",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q61360109",
+    "imdb": "tt9899340",
+    "tmdb": 87553
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 16,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

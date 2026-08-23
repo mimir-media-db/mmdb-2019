@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_justimus_esittaa_duo_2019",
+  "title": "Justimus esittää: Duo",
+  "start_year": 2019,
+  "end_year": 2020,
+  "external_ids": {
+    "wikidata": "Q76531741",
+    "imdb": "tt11321910",
+    "tmdb": 158601
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 16,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "FI"
+  ]
+}

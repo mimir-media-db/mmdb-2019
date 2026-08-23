@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_punk_2018",
+  "title": "Punk",
+  "start_year": 2018,
+  "end_year": 2018,
+  "external_ids": {
+    "wikidata": "Q60763089",
+    "imdb": "tt9419282",
+    "tmdb": 84929
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Documentary",
+    "Music"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_113_2018",
+  "title": "113",
+  "start_year": 2018,
+  "end_year": 2020,
+  "external_ids": {
+    "wikidata": "Q92734587"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 20,
+  "genres": [
+    "docu-soap"
+  ],
+  "is_adult": false,
+  "countries": [
+    "NO"
+  ]
+}

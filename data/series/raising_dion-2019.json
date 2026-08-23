@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_raising_dion_2019",
+  "title": "Raising Dion",
+  "start_year": 2019,
+  "end_year": 2022,
+  "external_ids": {
+    "wikidata": "Q43401289",
+    "imdb": "tt7826108",
+    "tmdb": 93392
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 17,
+  "genres": [
+    "Drama",
+    "Sci-Fi"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

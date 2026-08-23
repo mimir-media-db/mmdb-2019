@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_munna_2019",
+  "title": "Munna",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q61126764",
+    "imdb": "tt9587606",
+    "tmdb": 87676
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IL"
+  ]
+}

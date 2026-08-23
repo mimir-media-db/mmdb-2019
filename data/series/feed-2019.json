@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_feed_2019",
+  "title": "The Feed",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q55635210",
+    "imdb": "tt8005176",
+    "tmdb": 93833
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 10,
+  "genres": [
+    "Drama",
+    "Mystery",
+    "Sci-Fi"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

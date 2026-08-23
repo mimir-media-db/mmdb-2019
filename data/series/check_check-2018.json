@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_check_check_2018",
+  "title": "Check Check",
+  "start_year": 2018,
+  "end_year": 2020,
+  "external_ids": {
+    "wikidata": "Q71812412",
+    "imdb": "tt11152678",
+    "tmdb": 95045
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 10,
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "DE"
+  ]
+}

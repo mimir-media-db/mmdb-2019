@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_keplers_2019",
+  "title": "Kepler(s)",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q65158422",
+    "imdb": "tt8548922",
+    "tmdb": 86798
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 6,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "FR"
+  ]
+}

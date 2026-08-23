@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_shadow_lines_2019",
+  "title": "Shadow Lines",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q87261069",
+    "imdb": "tt8734462",
+    "tmdb": 93891
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 18,
+  "genres": [
+    "Drama",
+    "Thriller"
+  ],
+  "is_adult": false,
+  "countries": [
+    "FI"
+  ]
+}

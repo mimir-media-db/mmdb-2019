@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_sistas_2019",
+  "title": "Sistas",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q85847223",
+    "imdb": "tt10752770",
+    "tmdb": 94686
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 7,
+  "total_episodes": 146,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

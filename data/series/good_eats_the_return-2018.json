@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_good_eats_the_return_2018",
+  "title": "Good Eats: The Return",
+  "start_year": 2018,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q96213614",
+    "imdb": "tt10771948"
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

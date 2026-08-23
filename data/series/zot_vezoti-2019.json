@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_zot_vezoti_2019",
+  "title": "Zot VeZoti",
+  "start_year": 2019,
+  "end_year": 2020,
+  "external_ids": {
+    "wikidata": "Q77679328",
+    "imdb": "tt11500782",
+    "tmdb": 194735
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 10,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IL"
+  ]
+}

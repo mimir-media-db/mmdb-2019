@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_senoras_del_hampa_2019",
+  "title": "Señoras del (h)AMPA",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q64548780",
+    "imdb": "tt8065786",
+    "tmdb": 89763
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 26,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "ES"
+  ]
+}

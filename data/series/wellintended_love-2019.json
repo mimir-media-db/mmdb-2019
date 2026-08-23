@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_wellintended_love_2019",
+  "title": "Well-Intended Love",
+  "start_year": 2019,
+  "end_year": 2020,
+  "external_ids": {
+    "wikidata": "Q60995220",
+    "imdb": "tt9886950",
+    "tmdb": 86605
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 20,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CN"
+  ]
+}

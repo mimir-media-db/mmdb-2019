@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_made_in_italy_2019",
+  "title": "Made in Italy",
+  "start_year": 2019,
+  "end_year": 2018,
+  "external_ids": {
+    "wikidata": "Q86664314",
+    "imdb": "tt9260992",
+    "tmdb": 94115
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 8,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IT"
+  ]
+}

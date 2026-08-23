@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_chosen_one_2019",
+  "title": "The Chosen One",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q64447539",
+    "imdb": "tt9048368",
+    "tmdb": 90290
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 12,
+  "genres": [
+    "Mystery",
+    "Thriller"
+  ],
+  "is_adult": false,
+  "countries": [
+    "BR"
+  ]
+}

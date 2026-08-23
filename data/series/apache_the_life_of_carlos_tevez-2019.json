@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_apache_the_life_of_carlos_tevez_2019",
+  "title": "Apache: The Life of Carlos Tevez",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q85742175",
+    "imdb": "tt10715172",
+    "tmdb": 92443
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Biography",
+    "Drama",
+    "Sport"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AR"
+  ]
+}

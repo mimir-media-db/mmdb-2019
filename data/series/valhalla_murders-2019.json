@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_valhalla_murders_2019",
+  "title": "The Valhalla Murders",
+  "start_year": 2019,
+  "end_year": 2020,
+  "external_ids": {
+    "wikidata": "Q87978239",
+    "imdb": "tt9100822",
+    "tmdb": 97405
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IS"
+  ]
+}

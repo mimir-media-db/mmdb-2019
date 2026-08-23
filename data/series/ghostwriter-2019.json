@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "s_ghostwriter_2019",
+  "title": "Ghostwriter",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q105564057",
+    "imdb": "tt11004134",
+    "tmdb": 93520
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "total_episodes": 39,
+  "genres": [
+    "Family",
+    "Fantasy",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CA",
+    "US"
+  ]
+}

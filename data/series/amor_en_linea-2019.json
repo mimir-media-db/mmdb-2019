@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_amor_en_linea_2019",
+  "title": "Amor en línea",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q66737918"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 8,
+  "genres": [
+    "Disaster"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CL"
+  ]
+}

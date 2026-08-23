@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_achikochi_audrey_2019",
+  "title": "Achikochi Audrey",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q85868381",
+    "tmdb": 123945
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "talk show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "JP"
+  ]
+}

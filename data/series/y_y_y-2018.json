@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_y_y_y_2018",
+  "title": "Y Y Y",
+  "start_year": 2018,
+  "end_year": 2018,
+  "external_ids": {
+    "wikidata": "Q65250105",
+    "imdb": "tt10423702",
+    "tmdb": 263254
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 7,
+  "genres": [
+    "Documentary"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IL"
+  ]
+}

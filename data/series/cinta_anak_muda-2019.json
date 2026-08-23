@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_cinta_anak_muda_2019",
+  "title": "Cinta Anak Muda",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q65205224"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 150,
+  "genres": [
+    "soap opera",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "ID"
+  ]
+}

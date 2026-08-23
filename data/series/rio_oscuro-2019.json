@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_rio_oscuro_2019",
+  "title": "Río Oscuro",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q61904827",
+    "imdb": "tt10379892"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 94,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CL"
+  ]
+}

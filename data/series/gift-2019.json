@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_gift_2019",
+  "title": "The Gift",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q63540684",
+    "imdb": "tt10075318",
+    "tmdb": 96348
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "total_episodes": 24,
+  "genres": [
+    "Drama",
+    "Fantasy",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "TR"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_trap_2019",
+  "title": "Trap",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q60549194",
+    "imdb": "tt9537396",
+    "tmdb": 86051
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 7,
+  "genres": [
+    "Thriller"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

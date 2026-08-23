@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_thunder_2019",
+  "title": "The Thunder",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q56272407",
+    "imdb": "tt10322972",
+    "tmdb": 89216
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 48,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CN"
+  ]
+}

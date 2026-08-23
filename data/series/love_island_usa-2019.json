@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_love_island_usa_2019",
+  "title": "Love Island USA",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q56276973",
+    "imdb": "tt8819906",
+    "tmdb": 90521
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 8,
+  "total_episodes": 261,
+  "genres": [
+    "Game-Show",
+    "Reality-TV",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

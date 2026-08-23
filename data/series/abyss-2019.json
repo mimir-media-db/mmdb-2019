@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_abyss_2019",
+  "title": "Abyss",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q61095392",
+    "imdb": "tt10055734",
+    "tmdb": 88328
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 16,
+  "genres": [
+    "Crime",
+    "Fantasy",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

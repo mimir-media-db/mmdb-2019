@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_perfect_life_2019",
+  "title": "Perfect Life",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q72932566",
+    "imdb": "tt8344544",
+    "tmdb": 94734
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 14,
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "ES"
+  ]
+}

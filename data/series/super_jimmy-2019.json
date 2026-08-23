@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_super_jimmy_2019",
+  "title": "Super Jimmy",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q65127837",
+    "imdb": "tt10375672",
+    "tmdb": 89674
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "FR"
+  ]
+}

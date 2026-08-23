@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_kings_of_pain_2019",
+  "title": "Kings of Pain",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q85774531",
+    "imdb": "tt11091524",
+    "tmdb": 95406
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Documentary",
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

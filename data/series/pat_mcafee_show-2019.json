@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_pat_mcafee_show_2019",
+  "title": "The Pat McAfee Show",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q122199453",
+    "imdb": "tt13173774",
+    "tmdb": 226708
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Comedy",
+    "News",
+    "Sport"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_bangkok_buddies_2019",
+  "title": "Bangkok Buddies",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q104855468",
+    "imdb": "tt11513508",
+    "tmdb": 95968
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "TH"
+  ]
+}

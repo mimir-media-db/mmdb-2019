@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_skvrna_2019",
+  "title": "Skvrna",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q62727555",
+    "imdb": "tt17679576",
+    "tmdb": 87963
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Drama",
+    "Fantasy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CZ"
+  ]
+}

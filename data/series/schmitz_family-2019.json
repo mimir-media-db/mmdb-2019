@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_schmitz_family_2019",
+  "title": "Schmitz & Family",
+  "start_year": 2019,
+  "end_year": 2020,
+  "external_ids": {
+    "wikidata": "Q61037351",
+    "imdb": "tt8857150"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 12,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "DE"
+  ]
+}

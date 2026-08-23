@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_enemy_within_2019",
+  "title": "The Enemy Within",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q55642275",
+    "imdb": "tt8390342",
+    "tmdb": 81946
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 13,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

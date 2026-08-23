@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_pili_pala_2019",
+  "title": "Pili Pala",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q97353539",
+    "imdb": "tt10161138",
+    "tmdb": 229547
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 4,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": []
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_spring_turns_to_spring_2019",
+  "title": "Spring Turns to Spring",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q60332249",
+    "imdb": "tt9537172",
+    "tmdb": 85540
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 32,
+  "genres": [
+    "Drama",
+    "Fantasy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

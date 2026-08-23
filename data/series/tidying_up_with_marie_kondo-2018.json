@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_tidying_up_with_marie_kondo_2018",
+  "title": "Tidying Up with Marie Kondo",
+  "start_year": 2018,
+  "end_year": 2018,
+  "external_ids": {
+    "wikidata": "Q60324083",
+    "imdb": "tt8115560",
+    "tmdb": 85202
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

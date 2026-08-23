@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_lindsay_lohans_beach_club_2019",
+  "title": "Lindsay Lohan's Beach Club",
+  "start_year": 2019,
+  "end_year": 2018,
+  "external_ids": {
+    "wikidata": "Q60515821",
+    "imdb": "tt8961828",
+    "tmdb": 85622
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 12,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

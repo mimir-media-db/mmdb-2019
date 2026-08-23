@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_grave_2019",
+  "title": "The Grave",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q74585715",
+    "imdb": "tt8304676",
+    "tmdb": 95050
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IL"
+  ]
+}

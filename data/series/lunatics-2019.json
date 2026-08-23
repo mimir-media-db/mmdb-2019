@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_lunatics_2019",
+  "title": "Lunatics",
+  "start_year": 2019,
+  "end_year": 2018,
+  "external_ids": {
+    "wikidata": "Q63247867",
+    "imdb": "tt8164794",
+    "tmdb": 88366
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 10,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AU"
+  ]
+}

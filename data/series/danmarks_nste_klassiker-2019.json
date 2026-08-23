@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "s_danmarks_nste_klassiker_2019",
+  "title": "Danmarks næste klassiker",
+  "start_year": 2019,
+  "end_year": 2024,
+  "external_ids": {
+    "wikidata": "Q64812406"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 5,
+  "total_episodes": 30,
+  "countries": [
+    "DK"
+  ]
+}

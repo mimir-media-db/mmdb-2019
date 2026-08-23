@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_tahiti_spirit_2019",
+  "title": "Tahiti Spirit",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q83303501",
+    "imdb": "tt11639908",
+    "tmdb": 98211
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 10,
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "PF"
+  ]
+}

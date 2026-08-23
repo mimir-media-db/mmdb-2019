@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_tetard_2019",
+  "title": "Têtard",
+  "start_year": 2019,
+  "end_year": 2021,
+  "external_ids": {
+    "wikidata": "Q114354667",
+    "imdb": "tt11390626",
+    "tmdb": 101142
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 25,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "FR"
+  ]
+}

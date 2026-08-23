@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_departure_2019",
+  "title": "Departure",
+  "start_year": 2019,
+  "end_year": 2023,
+  "external_ids": {
+    "wikidata": "Q60769150",
+    "imdb": "tt9252156",
+    "tmdb": 91552
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "total_episodes": 18,
+  "genres": [
+    "Drama",
+    "Mystery",
+    "Thriller"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CA"
+  ]
+}

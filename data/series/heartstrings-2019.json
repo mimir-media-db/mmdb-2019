@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_heartstrings_2019",
+  "title": "Heartstrings",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q60764864",
+    "imdb": "tt8509922",
+    "tmdb": 86456
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Music"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

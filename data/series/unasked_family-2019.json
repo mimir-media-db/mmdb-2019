@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_unasked_family_2019",
+  "title": "Unasked Family",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q70970383",
+    "imdb": "tt11214392",
+    "tmdb": 94836
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 123,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

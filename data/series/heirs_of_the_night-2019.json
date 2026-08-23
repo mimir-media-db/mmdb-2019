@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "s_heirs_of_the_night_2019",
+  "title": "Heirs of the Night",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q64513656",
+    "imdb": "tt8347410",
+    "tmdb": 93842
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 26,
+  "genres": [
+    "Fantasy",
+    "Horror"
+  ],
+  "is_adult": false,
+  "countries": [
+    "DE",
+    "LV",
+    "NO"
+  ]
+}

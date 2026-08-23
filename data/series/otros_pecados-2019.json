@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_otros_pecados_2019",
+  "title": "Otros pecados",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q65163052",
+    "imdb": "tt10673230",
+    "tmdb": 88983
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 10,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AR"
+  ]
+}

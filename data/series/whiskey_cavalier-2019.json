@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_whiskey_cavalier_2019",
+  "title": "Whiskey Cavalier",
+  "start_year": 2019,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q53495511",
+    "imdb": "tt7599942",
+    "tmdb": 82094
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 13,
+  "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

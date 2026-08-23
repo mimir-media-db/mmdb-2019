@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_awake_the_million_dollar_game_2019",
+  "title": "Awake: The Million Dollar Game",
+  "start_year": 2019,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q65048124",
+    "imdb": "tt10370956",
+    "tmdb": 90295
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Game-Show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}
