@@ -8,6 +8,12 @@
     "wikidata": "Q109042770",
     "imdb": "tt8652726"
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2019-02-16"
+  "last_updated": "2026-08-23",
+  "release_date": "2019-02-16",
+  "genres": [
+    "Comedy",
+    "Horror",
+    "Short"
+  ],
+  "is_adult": false
 }

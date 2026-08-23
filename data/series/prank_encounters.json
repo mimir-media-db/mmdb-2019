@@ -9,7 +9,13 @@
     "imdb": "tt10487072",
     "tmdb": 94515
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 1,
-  "total_episodes": 9
+  "total_episodes": 9,
+  "genres": [
+    "Comedy",
+    "Horror",
+    "Reality-TV"
+  ],
+  "is_adult": false
 }

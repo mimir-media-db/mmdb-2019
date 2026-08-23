@@ -9,5 +9,11 @@
     "imdb": "tt6532868",
     "tmdb": 88557
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Biography",
+    "Drama",
+    "Mystery"
+  ],
+  "is_adult": false
 }

@@ -7,6 +7,13 @@
   "external_ids": {
     "wikidata": "Q111664311"
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2019-12-20"
+  "last_updated": "2026-08-23",
+  "release_date": "2019-12-20",
+  "genres": [
+    "Drama",
+    "Comedy",
+    "Action",
+    "Crime"
+  ],
+  "is_adult": false
 }

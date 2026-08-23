@@ -7,5 +7,10 @@
   "external_ids": {
     "wikidata": "Q97235762"
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Western",
+    "television serial"
+  ],
+  "is_adult": false
 }

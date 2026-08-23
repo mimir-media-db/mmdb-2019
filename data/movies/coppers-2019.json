@@ -8,6 +8,11 @@
     "wikidata": "Q67381061",
     "imdb": "tt10793310"
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2019-09-07"
+  "last_updated": "2026-08-23",
+  "release_date": "2019-09-07",
+  "genres": [
+    "Crime",
+    "Documentary"
+  ],
+  "is_adult": false
 }

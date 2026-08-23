@@ -9,7 +9,13 @@
     "imdb": "tt7403574",
     "tmdb": 518604
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2019-06-27",
-  "runtime_minutes": 70
+  "runtime_minutes": 70,
+  "genres": [
+    "Animation",
+    "Family",
+    "Fantasy"
+  ],
+  "is_adult": false
 }

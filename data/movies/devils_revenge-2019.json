@@ -9,6 +9,10 @@
     "imdb": "tt9469842",
     "tmdb": 635737
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2019-10-01"
+  "last_updated": "2026-08-23",
+  "release_date": "2019-10-01",
+  "genres": [
+    "Horror"
+  ],
+  "is_adult": false
 }

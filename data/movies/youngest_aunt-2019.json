@@ -8,6 +8,11 @@
     "wikidata": "Q79998731",
     "tmdb": 617569
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2019-07-18"
+  "last_updated": "2026-08-23",
+  "release_date": "2019-07-18",
+  "genres": [
+    "Musical",
+    "Spy"
+  ],
+  "is_adult": false
 }

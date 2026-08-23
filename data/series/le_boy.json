@@ -8,7 +8,11 @@
     "wikidata": "Q63774201",
     "imdb": "tt12210614"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 3,
-  "total_episodes": 90
+  "total_episodes": 90,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false
 }

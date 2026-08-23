@@ -8,6 +8,11 @@
     "wikidata": "Q60996925",
     "tmdb": 87444
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 11
+  "last_updated": "2026-08-23",
+  "total_episodes": 11,
+  "genres": [
+    "reality television",
+    "travel documentary"
+  ],
+  "is_adult": false
 }

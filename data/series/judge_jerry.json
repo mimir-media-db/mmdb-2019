@@ -9,5 +9,10 @@
     "imdb": "tt9343736",
     "tmdb": 93364
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Drama",
+    "Reality-TV"
+  ],
+  "is_adult": false
 }

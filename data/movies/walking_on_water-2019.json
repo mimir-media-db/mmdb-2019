@@ -9,7 +9,13 @@
     "imdb": "tt7681868",
     "tmdb": 541579
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2019-04-11",
-  "runtime_minutes": 105
+  "runtime_minutes": 105,
+  "genres": [
+    "Adventure",
+    "Comedy",
+    "Documentary"
+  ],
+  "is_adult": false
 }

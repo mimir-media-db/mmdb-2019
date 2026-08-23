@@ -9,5 +9,11 @@
     "imdb": "tt9103932",
     "tmdb": 91724
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Documentary",
+    "History",
+    "War"
+  ],
+  "is_adult": false
 }

@@ -8,5 +8,10 @@
     "wikidata": "Q101002556",
     "tmdb": 105232
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "variety show",
+    "sketch comedy"
+  ],
+  "is_adult": false
 }

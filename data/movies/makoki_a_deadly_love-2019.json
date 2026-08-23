@@ -9,6 +9,12 @@
     "imdb": "tt8716282",
     "tmdb": 680809
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2019-06-21"
+  "last_updated": "2026-08-23",
+  "release_date": "2019-06-21",
+  "genres": [
+    "Action",
+    "Comedy",
+    "Romance"
+  ],
+  "is_adult": false
 }

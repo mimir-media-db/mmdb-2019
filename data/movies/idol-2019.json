@@ -9,7 +9,12 @@
     "imdb": "tt7095698",
     "tmdb": 572696
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2019-02-08",
-  "runtime_minutes": 144
+  "runtime_minutes": 144,
+  "genres": [
+    "Crime",
+    "Thriller"
+  ],
+  "is_adult": false
 }

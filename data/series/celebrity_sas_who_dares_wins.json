@@ -9,5 +9,10 @@
     "imdb": "tt11716332",
     "tmdb": 88126
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Game-Show",
+    "Reality-TV"
+  ],
+  "is_adult": false
 }

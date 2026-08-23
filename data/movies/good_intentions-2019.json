@@ -9,7 +9,11 @@
     "imdb": "tt10888554",
     "tmdb": 621739
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2019-09-07",
-  "runtime_minutes": 86
+  "runtime_minutes": 86,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false
 }

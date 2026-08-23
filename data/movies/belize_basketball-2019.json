@@ -7,7 +7,12 @@
   "external_ids": {
     "wikidata": "Q123913493"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2019-08-11",
-  "runtime_minutes": 52
+  "runtime_minutes": 52,
+  "genres": [
+    "Documentary",
+    "sport film"
+  ],
+  "is_adult": false
 }

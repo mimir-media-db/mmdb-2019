@@ -9,6 +9,11 @@
     "imdb": "tt10779084",
     "tmdb": 621766
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2019-01-01"
+  "last_updated": "2026-08-23",
+  "release_date": "2019-01-01",
+  "genres": [
+    "Documentary",
+    "Sport"
+  ],
+  "is_adult": false
 }

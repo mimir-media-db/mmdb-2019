@@ -7,6 +7,10 @@
   "external_ids": {
     "wikidata": "Q84049098"
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 15
+  "last_updated": "2026-08-23",
+  "total_episodes": 15,
+  "genres": [
+    "Spy"
+  ],
+  "is_adult": false
 }

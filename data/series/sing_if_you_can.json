@@ -7,7 +7,11 @@
   "external_ids": {
     "wikidata": "Q122762333"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 4,
-  "total_episodes": 49
+  "total_episodes": 49,
+  "genres": [
+    "game show"
+  ],
+  "is_adult": false
 }

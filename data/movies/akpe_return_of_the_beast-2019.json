@@ -8,7 +8,12 @@
     "wikidata": "Q108933720",
     "imdb": "tt19408408"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2019-10-27",
-  "runtime_minutes": 95
+  "runtime_minutes": 95,
+  "genres": [
+    "Action",
+    "Drama"
+  ],
+  "is_adult": false
 }

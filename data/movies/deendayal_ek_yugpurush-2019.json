@@ -8,6 +8,10 @@
     "wikidata": "Q60737702",
     "imdb": "tt8695934"
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2019-03-01"
+  "last_updated": "2026-08-23",
+  "release_date": "2019-03-01",
+  "genres": [
+    "Biography"
+  ],
+  "is_adult": false
 }

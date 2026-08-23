@@ -9,6 +9,10 @@
     "imdb": "tt8621438",
     "tmdb": 584270
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2019-02-05"
+  "last_updated": "2026-08-23",
+  "release_date": "2019-02-05",
+  "genres": [
+    "Biography"
+  ],
+  "is_adult": false
 }

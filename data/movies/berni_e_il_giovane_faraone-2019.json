@@ -8,6 +8,12 @@
     "wikidata": "Q65465278",
     "imdb": "tt10555946"
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2019-07-20"
+  "last_updated": "2026-08-23",
+  "release_date": "2019-07-20",
+  "genres": [
+    "Adventure",
+    "Comedy",
+    "Family"
+  ],
+  "is_adult": false
 }
